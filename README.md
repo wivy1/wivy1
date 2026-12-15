@@ -1,6 +1,6 @@
 # Currently working on:
 
-* **Animation reconstruction:** extracting editable cel-like layers from finished animation for realistic (non-interpolated) frame-rate improvement
+* **Animation deconstruction:** extracting cel layers from finished traditional animation for realistic (non-interpolated) improvements
 * **LLM-assisted transcription:** preserving niche audio programs with highly-researched domain-aware transcription and speaker attribution 
 * **LLM fine-tuning:** local fine-tuning of open-source LLMs to reproduce Mandarin-to-English "Chinglish" patterns
 * **Electron microscopy:** restoring a JEOL JSM-5600LV scanning electron microscope to image my red blood cells in my garage
